@@ -5,7 +5,7 @@ const ENV_URL = {
   PROD: "https://www.saucedemo.com/",
 } as const;
 
-const ENV = (process.env.ENV as keyof typeof ENV_URL) || "PROD";
+const ENV = (process.env.ENV as keyof typeof ENV_URL) || "DEV";
 
 export const BASE_URL = (ENV_URL as any)[ENV];
 export const USERNAME = "standard_user";

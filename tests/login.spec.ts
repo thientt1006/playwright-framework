@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { LoginPage } from "../src/pages/loginPage";
+import { LoginPage } from "../src/pages/LoginPage";
 import { BASE_URL, USERNAME, PASSWORD } from "../src/utils/envConfig";
 
 test("Login with valid credentials", async ({ page }) => {

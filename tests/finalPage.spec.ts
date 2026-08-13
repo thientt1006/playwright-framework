@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 import { BASE_URL, USERNAME, PASSWORD } from "../src/utils/envConfig";
 import { ProductPage } from "../src/pages/ProductPage";
-import { LoginPage } from "../src/pages/loginPage";
+import { LoginPage } from "../src/pages/LoginPage";
 import { CartPage } from "../src/pages/CartPage";
 import { CheckoutPage } from "../src/pages/CheckoutPage";
 import { checkoutData } from "../src/test-data/checkoutData";
